@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  min-height: 100vh;
+}
+
+/* scrollbar بسيط */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background-color: rgb(203 213 225); border-radius: 9999px; }
+.dark ::-webkit-scrollbar-thumb { background-color: rgb(51 65 85); }
